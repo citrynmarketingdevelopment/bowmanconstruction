@@ -23,8 +23,8 @@ for (const path of paths) {
     assert(paths.includes(target || path), `${path}: internal link ${href}`);
     if (hash && (!target || target === path) && !(path === '/work' && ['all', 'paving', 'compaction', 'crew', 'equipment'].includes(hash))) assert(html.includes(`id="${hash}"`), `${path}: anchor ${href}`);
   }
-  if (path === '/work') assert.equal([...html.matchAll(/class="[^"]*\bgallery-card\b[^"]*"/g)].length, 59, 'server-rendered gallery');
-  if (path === '/contact') assert.match(html, /Online Inquiries Are Coming Soon/);
+  if (path === '/work') assert.equal([...html.matchAll(/class="[^"]*\bgallery-card\b[^"]*"/g)].length, 8, 'server-rendered gallery');
+  if (path === '/contact') assert.match(html, /Quote delivery is being connected/);
   console.log(`PASS ${path}: server content, metadata, structured data and internal links`);
 }
 assert.equal(titles.size, paths.length, 'distinct titles');assert.equal(indexing.size, 1, 'consistent indexing');

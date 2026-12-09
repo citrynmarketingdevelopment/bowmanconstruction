@@ -3,7 +3,7 @@ export default function SiteFooter({ currentPath }) { return (
 <footer className="site-footer frame">
     <div className="footer-columns">
       <div className="footer-brand-column">
-        <Link className="brand" href="/" aria-current={currentPath === "/" ? "page" : undefined} aria-label="Bowman Construction Home"><img src="/assets/bowman-logo-reversed.svg" width="64" height="64" alt="" /><span className="brand-name">Bowman<span>Construction LLC</span></span></Link>
+        <Link className="brand" href="/" aria-current={currentPath === "/" ? "page" : undefined} aria-label="Bowman Construction Home"><img src="/assets/bowman-logo-blue.svg" width="64" height="64" alt="" /><span className="brand-name">Bowman<span>Construction LLC</span></span></Link>
         <p>A Family Name Behind Every Job.<br />Grading, Paving, Concrete, And Care For The Surface.</p>
       </div>
       <nav className="footer-column" aria-label="Explore Bowman">
