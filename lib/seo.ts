@@ -37,7 +37,7 @@ export function structuredData(path: string, title: string, description: string)
     description: 'A Family Name Behind Every Job. Grading, Paving, Concrete, And Care For The Surface.',
     ...(siteUrl ? {
       '@id': absolute('/#organization'), url: absolute('/'),
-      logo: { '@type': 'ImageObject', url: absolute('/assets/bowman-logo.png') },
+      logo: { '@type': 'ImageObject', url: absolute('/assets/bowman-construction-logo.svg') },
       image: absolute('/assets/bowman-construction-share.png'),
     } : {}),
     hasOfferCatalog: {
