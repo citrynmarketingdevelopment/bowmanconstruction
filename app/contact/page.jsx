@@ -2,6 +2,7 @@ import SiteHeader from '../../components/site-header';
 import SiteFooter from '../../components/site-footer';
 import Interactions from '../../components/interactions';
 import StructuredData from '../../components/structured-data';
+import { readInquiryMailConfig } from '../../lib/inquiry-mail';
 import { pageMetadata } from '../../lib/seo';
 
 export const metadata = pageMetadata("/contact", "Request A Quote | Bowman Construction", "Contact Bowman Construction About Grading, Paving, Concrete, Asphalt Maintenance, Seal Coating, Or Striping. Share Your Project Details Or Call (661) 361-7840.");
@@ -17,9 +18,13 @@ export default function Page() {
       <p>Tell us what you have in mind. Share the location, work needed, and your preferred timing so we can discuss your quote.</p>
       <a className="text-link inquiry-call" href="tel:+16613617840">Prefer A Call? (661) 361-7840</a>
     </section>
-    <form id="inquiry-form" className="inquiry-form" noValidate={true}>
+    <form id="inquiry-form" className="inquiry-form" method="post" action="/api/contact" noValidate={true}>
       <p className="form-guide">Just Three Required Fields. Everything Else Is Optional.</p>
       <div id="inquiry-errors" className="form-errors" role="alert" tabIndex="-1" hidden={true}></div>
+      <div hidden={true}>
+        <label htmlFor="inquiry-website">Leave This Field Empty</label>
+        <input id="inquiry-website" name="website" tabIndex="-1" autoComplete="off" />
+      </div>
       <div className="inquiry-fields">
         <div className="inquiry-field">
           <label htmlFor="inquiry-name">Your Name <span>(Required)</span></label>
@@ -58,8 +63,10 @@ export default function Page() {
         </div>
       </div>
       <div className="inquiry-submit">
-        <button className="button button-primary" type="submit">Request Quote</button>
-        <p id="inquiry-status" className="inquiry-status" role="status" aria-live="polite">Quote delivery is being connected. Please call (661) 361-7840 to request a quote.</p>
+        <button className="button button-primary" type="submit" disabled={true}>Request Quote</button>
+        <p id="inquiry-status" className="inquiry-status" role="status" aria-live="polite">{readInquiryMailConfig()
+          ? 'We’ll Use Your Contact Details To Reply About Your Project.'
+          : 'Quote delivery is being connected. Please call (661) 361-7840 to request a quote.'}</p>
       </div>
       <noscript><p className="field-help">Please Call <a href="tel:+16613617840">(661) 361-7840</a> To Discuss Your Project.</p></noscript>
     </form>

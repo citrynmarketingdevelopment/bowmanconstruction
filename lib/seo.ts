@@ -9,7 +9,6 @@ function configuredOrigin(value: string | undefined): string | undefined {
   return url.origin;
 }
 
-// Deliberately unset until the client's production domain is chosen.
 export const siteUrl = configuredOrigin(process.env.SITE_URL);
 export const pagePaths = ['/', '/services', '/work', '/our-story', '/contact'] as const;
 
