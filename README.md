@@ -41,7 +41,7 @@ With `SITE_URL` blank, review builds send `noindex` metadata, disallow crawling 
 
 ## Contact form
 
-The Request Quote form submits to `/api/contact`, which validates the inquiry and sends it through SMTP.com. Set `SMTP_API`, `SMTP_CHANNEL`, `CONTACT_FROM_EMAIL`, and `CONTACT_TO_EMAIL` on the server. Production uses the authenticated sender `contactforms@citryn.com` and temporarily delivers to `citryn.contactforms@gmail.com`. To change the destination, update `CONTACT_TO_EMAIL` and redeploy.
+The Request Quote form submits to `/api/contact`, which validates the inquiry and sends it through SMTP.com. Set `SMTP_API`, `SMTP_CHANNEL`, `CONTACT_FROM_EMAIL`, and `CONTACT_TO_EMAIL` on the server. Production uses the authenticated sender `contactforms@citryn.com` and sends one notification to Bowman Construction at `info@bowmancst.com`. To change the destination, update `CONTACT_TO_EMAIL` and redeploy.
 
 The form confirms submission after SMTP.com accepts the message. Email inquiries use the visitor's address for replies. Phone-only inquiries include the number in the message. Without credentials, the form directs visitors to call (661) 361-7840.
 
