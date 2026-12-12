@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import SiteHeader from './../components/site-header';
+import ServiceOverview from './../components/service-overview';
 import SiteFooter from './../components/site-footer';
 import Interactions from './../components/interactions';
 import StructuredData from './../components/structured-data';
@@ -20,7 +21,7 @@ export default function Page() {
       </video>
       <button className="hero-video-toggle" type="button" hidden={true}>Pause Video</button>
       <div className="hero-content frame">
-        <h1 id="hero-title">Built On<br />Solid Ground</h1>
+        <h1 id="hero-title"><span>Bowman</span><span>Construction</span></h1>
         <div className="hero-bottom">
           <p>Grading, Asphalt Paving, And Concrete.<br />A Family Name Behind Every Job.</p>
           <Link className="button button-primary quote-button" href="/contact">Request a Quote</Link>
@@ -28,49 +29,8 @@ export default function Page() {
       </div>
     </section>
 
-    <div className="service-ribbon" aria-label="Construction Services">
-      <div className="frame ribbon-inner"><span>Grading</span><span>Paving &amp; Concrete</span><span>Asphalt Maintenance</span><span>Seal Coating &amp; Striping</span></div>
-    </div>
-
-    <section id="services" className="services section frame" aria-labelledby="services-title">
-      <div className="section-heading reveal">
-        <h2 id="services-title">From The Ground Up</h2>
-        <p>Prepare It Right. Build It Well. Keep It Working.<br />One Crew For The Work Your Property Needs.</p>
-      </div>
-      <div className="service-panels" aria-label="Explore Bowman Construction Services">
-        <article id="grading" className="service-panel is-active">
-          <img className="service-panel-photo" src="/assets/photos/bowman-construction-asphalt-paving-machine-on-road.webp" width="1536" height="2048" alt="Bowman Paving Equipment On A Prepared Road Construction Site" loading="lazy" />
-          <div className="service-panel-content">
-            <h3 id="grading-title">Grading</h3>
-            <p id="grading-description" className="service-panel-description">Site Grading And Base Preparation. A Solid Foundation For The Work Ahead.</p>
-          </div>
-        <button className="service-trigger" type="button" aria-labelledby="grading-title" aria-expanded="true" aria-controls="grading-description"><span className="visually-hidden">Explore This Service</span></button>
-        </article>
-        <article id="paving-concrete" className="service-panel">
-          <img className="service-panel-photo" src="/assets/photos/bowman-construction-asphalt-paver-laying-new-road-surface.webp" width="2048" height="1536" alt="Bowman Asphalt Paver At The Road Construction Site" loading="lazy" />
-          <div className="service-panel-content">
-            <h3 id="paving-concrete-title">Paving &amp;<br />Concrete</h3>
-            <p id="paving-concrete-description" className="service-panel-description">Asphalt Paving And Concrete Work, Planned Around Your Property And Finished With Care.</p>
-          </div>
-        <button className="service-trigger" type="button" aria-labelledby="paving-concrete-title" aria-expanded="false" aria-controls="paving-concrete-description"><span className="visually-hidden">Explore This Service</span></button>
-        </article>
-        <article id="asphalt-maintenance" className="service-panel">
-          <img className="service-panel-photo" src="/assets/photos/bowman-construction-worker-hand-raking-hot-asphalt-at-screed.webp" width="2048" height="1536" alt="Bowman Worker Hand Finishing Asphalt Beside The Paving Machine" loading="lazy" />
-          <div className="service-panel-content">
-            <h3 id="asphalt-maintenance-title">Asphalt<br />Maintenance</h3>
-            <p id="asphalt-maintenance-description" className="service-panel-description">Keep Your Pavement Working. Care And Maintenance Suited To The Condition Of Your Surface.</p>
-          </div>
-        <button className="service-trigger" type="button" aria-labelledby="asphalt-maintenance-title" aria-expanded="false" aria-controls="asphalt-maintenance-description"><span className="visually-hidden">Explore This Service</span></button>
-        </article>
-        <article id="seal-coating-striping" className="service-panel">
-          <img className="service-panel-photo" src="/assets/photos/bowman-construction-tandem-roller-compacting-new-road-pavement.webp" width="2048" height="1536" alt="Bowman Roller Working Across A New Asphalt Surface" loading="lazy" />
-          <div className="service-panel-content">
-            <h3 id="seal-coating-striping-title">Seal Coating<br />&amp; Striping</h3>
-            <p id="seal-coating-striping-description" className="service-panel-description">Protect The Surface. Bring Definition Back With Seal Coating And Clear Pavement Markings.</p>
-          </div>
-        <button className="service-trigger" type="button" aria-labelledby="seal-coating-striping-title" aria-expanded="false" aria-controls="seal-coating-striping-description"><span className="visually-hidden">Explore This Service</span></button>
-        </article>
-      </div>
+    <section id="services" className="services section frame" aria-label="Our Services">
+      <ServiceOverview />
 
     </section>
 
@@ -83,7 +43,7 @@ export default function Page() {
         </Link>
         <Link className="work-image reveal" href="/work#compaction">
           <div className="image-wrap"><img src="/assets/photos/bowman-construction-tandem-roller-compacting-asphalt-with-water-spray.webp" width="1638" height="2048" alt="Tandem Drum Roller Compacting Fresh Asphalt With Water Spray" loading="lazy" /></div>
-          <div className="image-caption"><h3>Built In Rolled Smooth</h3><span>Compaction</span></div>
+          <div className="image-caption"><h3>The Final Pass</h3><span>Compaction</span></div>
         </Link>
 
       </div>

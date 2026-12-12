@@ -1,6 +1,6 @@
 # Bowman Construction — Next.js
 
-The complete Bowman Construction website, migrated from the original five-page HTML site to Next.js App Router. The local review now uses a brighter blue palette, Outfit typography, white and gold buttons, supplied no-filter photos, and the updated header film.
+The complete Bowman Construction website, migrated from the original five-page HTML site to Next.js App Router. The website uses white content sections balanced by dark brand sections, uppercase lettering, restrained blue accents, Barlow Condensed display type and Outfit body type, supplied no-filter photos, and the updated header film.
 
 ## Run locally
 
@@ -19,7 +19,7 @@ All five pages are prerendered by Next.js. Their content and SEO metadata are pr
 
 | Route | Content |
 | --- | --- |
-| `/` | Home, header video, expanding services, featured work, family overview and FAQ |
+| `/` | Home, header video, service overview, featured work, family overview and FAQ |
 | `/services` | Grading, paving/concrete, asphalt maintenance, seal coating and striping |
 | `/our-story` | About Bowman Construction, Ron Bowman and his industry experience since 1995 |
 | `/work` | Eight selected no-filter photographs of Bowman work and equipment, with category filters and photo viewer |
@@ -27,7 +27,7 @@ All five pages are prerendered by Next.js. Their content and SEO metadata are pr
 
 The original `.html` URLs permanently redirect to these routes, preserving query strings and browser fragments. Internal links use Next.js navigation.
 
-- `app/`: routes, root layout, original stylesheet, metadata routes and 404 page.
+- `app/`: routes, root layout, shared stylesheet, metadata routes and 404 page.
 - `components/`: shared navigation/footer, structured data and the client interaction boundary.
 - `lib/`: SEO configuration and existing browser interactions with event/observer cleanup.
 - `public/assets/`: original branding, licensed fonts, photographs, thumbnails and header video.
@@ -47,7 +47,7 @@ The form confirms submission after SMTP.com accepts the message. Email inquiries
 
 ## Video and accessibility
 
-The supplied “Bowman Construction Site.webm” replaces the original film; its opening 8.5 seconds containing the shovel-leaning sequence were removed. The video retains pause/play controls and a photograph fallback. It does not load with reduced-motion or data-saving preferences, and pauses when the header is out of view or the page is hidden. Existing keyboard service navigation, Escape-to-close menus, native FAQ details, gallery navigation, form labels, error focus and no-JavaScript content are preserved.
+The supplied “Bowman Construction Site.webm” replaces the original film; its opening 8.5 seconds containing the shovel-leaning sequence were removed. The video retains pause/play controls and a photograph fallback. It does not load with reduced-motion or data-saving preferences, and pauses when the header is out of view or the page is hidden. Service-specific quote links, Escape-to-close menus, native FAQ details, gallery navigation, form labels, error focus and no-JavaScript content are preserved.
 
 ## Hosting
 
@@ -60,3 +60,13 @@ Before public launch, confirm the phone number, contractor license, service area
 The supplied no-filter WebPs replace every displayed jobsite photo. Full-size files are copied unchanged; gallery thumbnails are resized without color adjustments. Photos and video have no tint, filter, or color overlay. Text sits below media to preserve legibility. The header film is 22.7 seconds after removing the opening shovel-leaning shot. Dedicated Kelly Trucking photographs have been removed and replaced with color photographs of Bowman’s crew, roller and paver. Separate grading, seal coating/striping and truck video clips remain pending source paths.
 
 The gallery has been reduced from 56 photographs to eight selected views, removing photos of the worker indicated in the owner’s December 8 screenshots. Homepage and About Us photography was replaced accordingly, and featured work reduced to two photos.
+
+## December 11 design refresh
+
+The hero now leads with the Bowman Construction name. All displayed lettering uses uppercase, and text decorations have been removed, including current-page and hover underlines. The address, 21215 Kratzmeyer Rd, Bakersfield, CA 93314, appears on Contact and in the shared footer with map links, and is included in the organization schema. Quote links from the service overview select the corresponding service on Contact.
+
+The service overview shows a road-paving operation. Incorrect grading and seal-coating images have been removed. The owner will provide the dirt-moving and seal-coat application photos; those service photographs remain pending. The original paving images are preserved in the asset folder.
+
+## December 11 follow-up revision
+
+Restored the supplied metallic gray SVG in the header and footer. Content sections use white backgrounds with dark lettering, balanced by a dark header, company section and footer. The homepage title is smaller. Removed service-link arrows, the service ribbon, the homepage “From The Ground Up” introduction and its supporting copy, the paving caption, and the oversized footer wordmark. Grading and seal-coat photographs remain pending from the owner.

@@ -2,7 +2,7 @@ import Link from 'next/link';
 export default function SiteHeader({ currentPath }) { return (
 <header className="site-header">
     <Link className="brand" href="/" aria-current={currentPath === "/" ? "page" : undefined} aria-label="Bowman Construction Home">
-      <img src="/assets/bowman-construction-logo.svg" width="60" height="60" alt="" />
+      <img src="/assets/bowman-logo-gray.svg" width="60" height="60" alt="" />
       <span className="brand-name">Bowman<span>Construction LLC</span></span>
     </Link>
     <nav className="desktop-nav" aria-label="Main Navigation">

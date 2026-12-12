@@ -3,7 +3,7 @@ export default function SiteFooter({ currentPath }) { return (
 <footer className="site-footer frame">
     <div className="footer-columns">
       <div className="footer-brand-column">
-        <Link className="brand" href="/" aria-current={currentPath === "/" ? "page" : undefined} aria-label="Bowman Construction Home"><img src="/assets/bowman-construction-logo.svg" width="64" height="64" alt="" /><span className="brand-name">Bowman<span>Construction LLC</span></span></Link>
+        <Link className="brand" href="/" aria-current={currentPath === "/" ? "page" : undefined} aria-label="Bowman Construction Home"><img src="/assets/bowman-logo-gray.svg" width="64" height="64" alt="" /><span className="brand-name">Bowman<span>Construction LLC</span></span></Link>
         <p>A Family Name Behind Every Job.<br />Grading, Paving, Concrete, And Care For The Surface.</p>
       </div>
       <nav className="footer-column" aria-label="Explore Bowman">
@@ -17,7 +17,7 @@ export default function SiteFooter({ currentPath }) { return (
       <div className="footer-column footer-contact">
         <h2>Let’s Talk</h2>
         <a href="tel:+16613617840">(661) 361-7840</a>
-        <p>Tell Us About Your Project.<br />We’ll Discuss The Next Steps.</p>
+        <address><a href="https://www.google.com/maps/search/?api=1&amp;query=21215+Kratzmeyer+Rd+Bakersfield+CA+93314">21215 Kratzmeyer Rd<br />Bakersfield, CA 93314</a></address>
         <p>California Contractor<br />License #988135</p>
       </div>
     </div>
