@@ -33,7 +33,7 @@ export function structuredData(path: string, title: string, description: string)
   const absolute = (relative: string) => new URL(relative, siteUrl).href;
   const organization = {
     '@type': 'Organization', name: 'Bowman Construction', legalName: 'Bowman Construction LLC',
-    telephone: '+1-661-361-7840',
+    telephone: '+1-661-361-7640',
     address: { '@type': 'PostalAddress', streetAddress: '21215 Kratzmeyer Rd', addressLocality: 'Bakersfield', addressRegion: 'CA', postalCode: '93314', addressCountry: 'US' },
     description: 'A Family Name Behind Every Job. Grading, Paving, Concrete, And Care For The Surface.',
     ...(siteUrl ? {
