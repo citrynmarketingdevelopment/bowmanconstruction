@@ -6,7 +6,7 @@ import Interactions from './../components/interactions';
 import StructuredData from './../components/structured-data';
 import { pageMetadata } from './../lib/seo';
 
-export const metadata = pageMetadata("/", "Bowman Construction | Grading, Asphalt Paving & Concrete", "Bowman Construction Offers Grading, Asphalt Paving, Concrete, Asphalt Maintenance, Seal Coating, And Striping. Call (661) 361-7840 To Discuss Your Project.");
+export const metadata = pageMetadata("/", "Bowman Construction | Grading, Asphalt Paving & Concrete", "Bowman Construction Offers Grading, Asphalt Paving, Concrete, Asphalt Maintenance, Seal Coating, And Striping. Call (661) 361-7640 To Discuss Your Project.");
 
 export default function Page() {
   return (<div className="">
@@ -75,7 +75,7 @@ export default function Page() {
         </details>
         <details className="faq-item" name="project-questions">
           <summary id="project-question-3"><span>How Do I Start A Project?</span><span className="faq-indicator" aria-hidden="true"></span></summary>
-          <div className="faq-answer"><p>Call Bowman Construction At (661) 361-7840. Share Your Project Location, The Work Needed, And Your Ideal Timeline So We Can Discuss The Next Steps.</p></div>
+          <div className="faq-answer"><p>Call Bowman Construction At (661) 361-7640. Share Your Project Location, The Work Needed, And Your Ideal Timeline So We Can Discuss The Next Steps.</p></div>
         </details>
         <details className="faq-item" name="project-questions">
           <summary id="project-question-4"><span>What Should I Have Ready?</span><span className="faq-indicator" aria-hidden="true"></span></summary>
@@ -91,14 +91,14 @@ export default function Page() {
     <section id="contact" className="contact-section section frame" aria-labelledby="contact-title">
       <div className="contact-heading reveal"><h2 id="contact-title">Let’s Get<br /> To Work</h2><img className="contact-heading-photo" src="/assets/photos/bowman-roller-at-work.webp" width="2048" height="1536" alt="Bowman Roller And Operator Compacting Fresh Asphalt" loading="lazy" /></div>
       <div className="contact-panel reveal">
-        <div><h3>Talk To Bowman</h3><p>Give Us A Call To Discuss The Job And The Next Steps.</p><a className="contact-phone" href="tel:+16613617840">(661) 361-7840</a></div>
+        <div><h3>Talk To Bowman</h3><p>Give Us A Call To Discuss The Job And The Next Steps.</p><a className="contact-phone" href="tel:+16613617640">(661) 361-7640</a></div>
         <div className="contact-action"><Link className="button button-primary quote-button" href="/contact">Request a Quote</Link></div>
       </div>
       <p className="contact-note">Have Your Project Location, The Work Needed, And Your Ideal Timeline Ready. We’ll Take It From There.</p>
     </section>
   </main>
     <SiteFooter currentPath="/" />
-    <StructuredData path="/" title="Bowman Construction | Grading, Asphalt Paving & Concrete" description="Bowman Construction Offers Grading, Asphalt Paving, Concrete, Asphalt Maintenance, Seal Coating, And Striping. Call (661) 361-7840 To Discuss Your Project." />
+    <StructuredData path="/" title="Bowman Construction | Grading, Asphalt Paving & Concrete" description="Bowman Construction Offers Grading, Asphalt Paving, Concrete, Asphalt Maintenance, Seal Coating, And Striping. Call (661) 361-7640 To Discuss Your Project." />
     <Interactions />
   </div>);
 }
