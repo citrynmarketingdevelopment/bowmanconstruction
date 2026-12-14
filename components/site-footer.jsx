@@ -16,7 +16,7 @@ export default function SiteFooter({ currentPath }) { return (
       </nav>
       <div className="footer-column footer-contact">
         <h2>Let’s Talk</h2>
-        <a href="tel:+16613617840">(661) 361-7840</a>
+        <a href="tel:+16613617640">(661) 361-7640</a>
         <address><a href="https://www.google.com/maps/search/?api=1&amp;query=21215+Kratzmeyer+Rd+Bakersfield+CA+93314">21215 Kratzmeyer Rd<br />Bakersfield, CA 93314</a></address>
         <p>California Contractor<br />License #988135</p>
       </div>
