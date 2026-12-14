@@ -5,7 +5,7 @@ import StructuredData from '../../components/structured-data';
 import { readInquiryMailConfig } from '../../lib/inquiry-mail';
 import { pageMetadata } from '../../lib/seo';
 
-export const metadata = pageMetadata("/contact", "Request A Quote | Bowman Construction", "Contact Bowman Construction About Grading, Paving, Concrete, Asphalt Maintenance, Seal Coating, Or Striping. Share Your Project Details Or Call (661) 361-7840.");
+export const metadata = pageMetadata("/contact", "Request A Quote | Bowman Construction", "Contact Bowman Construction About Grading, Paving, Concrete, Asphalt Maintenance, Seal Coating, Or Striping. Share Your Project Details Or Call (661) 361-7640.");
 
 export default function Page() {
   return (<div className="inner-page contact-page-body">
@@ -16,7 +16,7 @@ export default function Page() {
     <section className="inquiry-intro" aria-labelledby="inquiry-title">
       <h1 id="inquiry-title">Request A Quote</h1>
       <p>Tell us what you have in mind. Share the location, work needed, and your preferred timing so we can discuss your quote.</p>
-      <a className="text-link inquiry-call" href="tel:+16613617840">Prefer A Call? (661) 361-7840</a>
+      <a className="text-link inquiry-call" href="tel:+16613617640">Prefer A Call? (661) 361-7640</a>
       <address className="business-address"><a href="https://www.google.com/maps/search/?api=1&amp;query=21215+Kratzmeyer+Rd+Bakersfield+CA+93314">21215 Kratzmeyer Rd<br />Bakersfield, CA 93314</a></address>
     </section>
     <form id="inquiry-form" className="inquiry-form" method="post" action="/api/contact" noValidate={true}>
@@ -67,13 +67,13 @@ export default function Page() {
         <button className="button button-primary" type="submit" disabled={true}>Request Quote</button>
         <p id="inquiry-status" className="inquiry-status" role="status" aria-live="polite">{readInquiryMailConfig()
           ? 'We’ll Use Your Contact Details To Reply About Your Project.'
-          : 'Quote delivery is being connected. Please call (661) 361-7840 to request a quote.'}</p>
+          : 'Quote delivery is being connected. Please call (661) 361-7640 to request a quote.'}</p>
       </div>
-      <noscript><p className="field-help">Please Call <a href="tel:+16613617840">(661) 361-7840</a> To Discuss Your Project.</p></noscript>
+      <noscript><p className="field-help">Please Call <a href="tel:+16613617640">(661) 361-7640</a> To Discuss Your Project.</p></noscript>
     </form>
   </main>
     <SiteFooter currentPath="/contact" />
-    <StructuredData path="/contact" title="Request A Quote | Bowman Construction" description="Contact Bowman Construction About Grading, Paving, Concrete, Asphalt Maintenance, Seal Coating, Or Striping. Share Your Project Details Or Call (661) 361-7840." />
+    <StructuredData path="/contact" title="Request A Quote | Bowman Construction" description="Contact Bowman Construction About Grading, Paving, Concrete, Asphalt Maintenance, Seal Coating, Or Striping. Share Your Project Details Or Call (661) 361-7640." />
     <Interactions />
   </div>);
 }
