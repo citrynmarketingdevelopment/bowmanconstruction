@@ -45,7 +45,7 @@ The Request Quote form submits to `/api/contact`, which validates the inquiry an
 
 Set `CONTACT_FROM_EMAIL` to an address on a domain authenticated in SMTP.com. The existing sender is `contactforms@citryn.com`. Verify `bowmancst.com` in SMTP.com before switching the sender to `ron@bowmancst.com`.
 
-The form confirms submission after SMTP.com accepts the message. Email inquiries use the visitor's address for replies. Phone-only inquiries include the number in the message. Without credentials, the form directs visitors to call (661) 361-7840.
+The form confirms submission after SMTP.com accepts the message. Email inquiries use the visitor's address for replies. Phone-only inquiries include the number in the message. Without credentials, the form directs visitors to call (661) 361-7640.
 
 ## Video and accessibility
 
