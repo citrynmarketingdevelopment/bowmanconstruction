@@ -8,8 +8,10 @@ export function readInquiryMailConfig() {
   const channel = process.env.SMTP_CHANNEL?.trim();
   const from = process.env.CONTACT_FROM_EMAIL?.trim();
   const to = process.env.CONTACT_TO_EMAIL?.trim();
+  const bcc = process.env.CONTACT_BCC_EMAIL?.trim();
   if (!apiKey || !channel || !from || !to || !isEmail(from) || !isEmail(to)) return null;
-  return { apiKey, channel, from, to };
+  if (bcc && !isEmail(bcc)) return null;
+  return { apiKey, channel, from, to, bcc: bcc?.toLowerCase() === to.toLowerCase() ? undefined : bcc };
 }
 
 export type Inquiry = {
@@ -117,7 +119,10 @@ export async function deliverInquiry(config: NonNullable<ReturnType<typeof readI
     },
     body: JSON.stringify({
       channel: config.channel,
-      recipients: { to: [{ address: config.to }] },
+      recipients: {
+        to: [{ address: config.to }],
+        ...(config.bcc ? { bcc: [{ address: config.bcc }] } : {}),
+      },
       originator: {
         from: { name: 'Bowman Construction', address: config.from },
         ...(isEmail(inquiry.replyTo) ? { reply_to: { address: inquiry.replyTo } } : {}),
