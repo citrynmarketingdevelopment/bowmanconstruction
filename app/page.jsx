@@ -51,7 +51,7 @@ export default function Page() {
 
     <section id="about" className="about-section section" aria-labelledby="about-title">
       <div className="about-layout frame">
-        <div className="about-image reveal"><img src="/assets/photos/bowman-construction-operator-driving-asphalt-paving-machine.webp" width="2048" height="1365" alt="Bowman Operator Running The Asphalt Paver" loading="lazy" /></div>
+        <div className="about-image reveal"><img src="/assets/photos/bowman-pneumatic-roller-equipment.webp" width="2048" height="1536" alt="Bowman Pneumatic Tire Roller On Fresh Asphalt" loading="lazy" /></div>
         <div className="about-copy reveal">
           <h2 id="about-title">Our Name<br />Our Standards</h2>
           <p>Owned and operated by Ron Bowman, Bowman Construction brings hands-on experience since 1995 in the paving and construction industry.</p>

@@ -35,8 +35,8 @@ export default function Page() {
         <a className="gallery-card reveal" href="/assets/photos/bowman-construction-asphalt-paver-laying-new-road-surface.webp" data-category="paving" data-caption="Bowman Paver On The Road" aria-label="View Photo: Bowman Paver On The Road">
           <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-asphalt-paver-laying-new-road-surface.webp" width="800" height="600" alt="Bowman Paver On The Road" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-operator-driving-asphalt-paving-machine.webp" data-category="paving" data-caption="Operating The Asphalt Paver" aria-label="View Photo: Operating The Asphalt Paver">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-operator-driving-asphalt-paving-machine.webp" width="800" height="533" alt="Operating The Asphalt Paver" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-pneumatic-roller-equipment.webp" data-category="equipment" data-caption="Pneumatic Tire Roller On The Job" aria-label="View Photo: Pneumatic Tire Roller On The Job">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-pneumatic-roller-equipment.webp" width="800" height="600" alt="Pneumatic Tire Roller On The Job" loading="lazy" /></div>
         </a>
         <a className="gallery-card reveal" href="/assets/photos/bowman-construction-worker-hand-raking-hot-asphalt-at-screed.webp" data-category="crew" data-caption="Hand Finishing At The Screed" aria-label="View Photo: Hand Finishing At The Screed">
           <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-worker-hand-raking-hot-asphalt-at-screed.webp" width="800" height="600" alt="Hand Finishing At The Screed" loading="lazy" /></div>
