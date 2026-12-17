@@ -26,29 +26,29 @@ export default function Page() {
         <button className="gallery-filter" data-filter="equipment" aria-pressed="false">Equipment</button>
       </div>
       <div className="gallery-grid">
-        <a className="gallery-card reveal" href="/assets/photos/bowman-asphalt-loading.webp" data-category="crew" data-caption="Loading Asphalt At The Jobsite" aria-label="View Photo: Loading Asphalt At The Jobsite">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-asphalt-loading.webp" width="800" height="600" alt="Loading Asphalt At The Jobsite" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-asphalt-delivery-into-hopper.webp" data-category="paving" data-caption="Asphalt Delivery Into The Paver Hopper" aria-label="View Photo: Asphalt Delivery Into The Paver Hopper">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-asphalt-delivery-into-hopper.webp" width="800" height="1067" alt="Asphalt Delivery Into The Paver Hopper" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-roller-operator-compacting-fresh-road-surface.webp" data-category="compaction" data-caption="Compacting The Fresh Surface" aria-label="View Photo: Compacting The Fresh Surface">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-roller-operator-compacting-fresh-road-surface.webp" width="800" height="1000" alt="Compacting The Fresh Surface" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-roller-working-road-edge.webp" data-category="compaction" data-caption="Roller Compacting The Road Edge" aria-label="View Photo: Roller Compacting The Road Edge">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-roller-working-road-edge.webp" width="800" height="1000" alt="Roller Compacting The Road Edge" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-asphalt-paver-laying-new-road-surface.webp" data-category="paving" data-caption="Bowman Paver On The Road" aria-label="View Photo: Bowman Paver On The Road">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-asphalt-paver-laying-new-road-surface.webp" width="800" height="600" alt="Bowman Paver On The Road" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-crew-hand-finishing-roadway.webp" data-category="crew" data-caption="Bowman Crew Hand Finishing The Roadway" aria-label="View Photo: Bowman Crew Hand Finishing The Roadway">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-crew-hand-finishing-roadway.webp" width="800" height="600" alt="Bowman Crew Hand Finishing The Roadway" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-pneumatic-roller-equipment.webp" data-category="equipment" data-caption="Pneumatic Tire Roller On The Job" aria-label="View Photo: Pneumatic Tire Roller On The Job">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-pneumatic-roller-equipment.webp" width="800" height="600" alt="Pneumatic Tire Roller On The Job" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-rollers-on-fresh-pavement.webp" data-category="compaction" data-caption="Two Rollers On Fresh Pavement" aria-label="View Photo: Two Rollers On Fresh Pavement">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-rollers-on-fresh-pavement.webp" width="800" height="600" alt="Two Rollers On Fresh Pavement" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-worker-hand-raking-hot-asphalt-at-screed.webp" data-category="crew" data-caption="Hand Finishing At The Screed" aria-label="View Photo: Hand Finishing At The Screed">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-worker-hand-raking-hot-asphalt-at-screed.webp" width="800" height="600" alt="Hand Finishing At The Screed" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-steel-drum-roller-front-view.webp" data-category="compaction" data-caption="Steel Drum Roller On Fresh Asphalt" aria-label="View Photo: Steel Drum Roller On Fresh Asphalt">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-steel-drum-roller-front-view.webp" width="800" height="600" alt="Steel Drum Roller On Fresh Asphalt" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-asphalt-paver-hopper-closeup.webp" data-category="equipment" data-caption="A Closer Look At The Equipment" aria-label="View Photo: A Closer Look At The Equipment">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-asphalt-paver-hopper-closeup.webp" width="800" height="1067" alt="A Closer Look At The Equipment" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-pneumatic-roller-rear-view.webp" data-category="equipment" data-caption="Pneumatic Roller On The Job" aria-label="View Photo: Pneumatic Roller On The Job">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-pneumatic-roller-rear-view.webp" width="800" height="600" alt="Pneumatic Roller On The Job" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-construction-pneumatic-tire-roller-compacting-asphalt-road.webp" data-category="compaction" data-caption="The Final Compaction Pass" aria-label="View Photo: The Final Compaction Pass">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-construction-pneumatic-tire-roller-compacting-asphalt-road.webp" width="800" height="600" alt="The Final Compaction Pass" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-water-truck-on-jobsite.webp" data-category="equipment" data-caption="Water Truck At The Jobsite" aria-label="View Photo: Water Truck At The Jobsite">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-water-truck-on-jobsite.webp" width="800" height="1067" alt="Water Truck At The Jobsite" loading="lazy" /></div>
         </a>
-        <a className="gallery-card reveal" href="/assets/photos/bowman-paver-operator.webp" data-category="equipment" data-caption="At The Paver Controls" aria-label="View Photo: At The Paver Controls">
-          <div className="image-wrap"><img src="/assets/thumbs/bowman-paver-operator.webp" width="800" height="1067" alt="At The Paver Controls" loading="lazy" /></div>
+        <a className="gallery-card reveal" href="/assets/photos/bowman-tandem-roller-side-view.webp" data-category="compaction" data-caption="Tandem Roller Compacting The Surface" aria-label="View Photo: Tandem Roller Compacting The Surface">
+          <div className="image-wrap"><img src="/assets/thumbs/bowman-tandem-roller-side-view.webp" width="800" height="600" alt="Tandem Roller Compacting The Surface" loading="lazy" /></div>
         </a>
       </div>
     </div>
