@@ -16,7 +16,7 @@ export default function Page() {
     <main id="main" className="services-page">
     <section className="page-intro frame" aria-labelledby="page-title">
       <div className="page-intro-copy"><h1 id="page-title">Our Services</h1><p>Grading, Paving, Concrete, And Care For The Surface. One Crew To Talk Through The Work Your Property Needs.</p><Link className="text-link" href="/contact">Discuss Your Project</Link></div>
-      <img src="/assets/photos/bowman-construction-leeboy-asphalt-paver-on-jobsite.webp" width="1365" height="2048" alt="Bowman Construction Paving Equipment At The Jobsite" fetchPriority="high" />
+      <img src="/assets/photos/bowman-truck-feeding-paving-operation.webp" width="2048" height="1536" alt="Dump Truck Feeding The Asphalt Paver" fetchPriority="high" />
     </section>
     <section id="services" className="services section frame" aria-label="Explore Our Construction Services">
       <ServiceOverview />
