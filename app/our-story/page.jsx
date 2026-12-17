@@ -15,7 +15,7 @@ export default function Page() {
     <main id="main" className="story-page">
     <section className="page-intro frame" aria-labelledby="page-title">
       <div className="page-intro-copy"><h1 id="page-title">Our Name<br />Our Standards</h1><p>Bowman Construction is built on experience dating back to 1995, hard work, and a commitment to doing things right.</p><Link className="text-link" href="/contact">Talk To Bowman</Link></div>
-      <img className="story-intro-photo" src="/assets/photos/bowman-crew-raking-asphalt-roadway.webp" width="2048" height="1536" alt="Bowman Crew Raking Fresh Asphalt On The Roadway" fetchPriority="high" />
+      <img className="story-intro-photo" src="/assets/photos/bowman-construction-paving-crew-finishing-asphalt-along-curb.webp" width="2048" height="1536" alt="Bowman Crew Working Together Around The Asphalt Paver" fetchPriority="high" />
     </section>
     <section className="story-content frame" aria-labelledby="experience-title">
       <div className="story-experience"><p>Hands-on experience<br />since</p><strong>1995</strong></div>
